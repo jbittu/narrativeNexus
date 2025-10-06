@@ -1,0 +1,56 @@
+
+# OS / System Files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+
+# IDE / Editor Configurations
+.vscode/
+.idea/
+*.iml
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+*.log
+
+
+# Environment / Credentials
+.env
+.env.local
+.env.*.local
+
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg
+*.egg-info/
+dist/
+build/
+.Python
+
+# Virtual environments
+venv/
+env/
+.venv/
+myvenv/   
+
+
+#logs
+*.log
+*.tmp
+*.bak
+*.swp
+
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Data files
+data/
+req_data/
